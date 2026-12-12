@@ -114,7 +114,7 @@ The current implementation is deliberately conservative. It reports `cannot_asse
 ### Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/shreebhan/squat-analysis-ai
 cd squat-analysis-ai
 ```
 
