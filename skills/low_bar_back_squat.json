@@ -1,0 +1,143 @@
+{
+  "skill_name": "Low-Bar Back Squat Assessment",
+  "skill_version": "1.0.0",
+  "reference": {
+    "document": "Assignment reference PDF",
+    "reference_page_offset": 3,
+    "scope": "Low-bar back squat technique",
+    "principle": "Assess only what is observable in the supplied video. Never infer hidden movement, internal effort, pain, or injury."
+  },
+  "assessment_statuses": [
+    "meets",
+    "does_not_meet",
+    "cannot_assess"
+  ],
+  "criteria": [
+    {
+      "id": "depth",
+      "name": "Squat depth",
+      "source_page": 24,
+      "source_section": "Squat depth and bottom position",
+      "side_view_assessability": "assessable_if_hip_and_knee_are_visible",
+      "evidence_required": ["hip_landmark", "knee_landmark", "bottom_frame"],
+      "rule": "At the bottom position, the hip joint should descend below the top of the patella.",
+      "measurement": "Relative vertical position of hip and knee landmarks at the bottom position.",
+      "limitations": "Landmarks are visual estimates. Clothing, occlusion, camera angle, and landmark error can make the comparison unreliable.",
+      "feedback_meets": "The observed squat depth appears to meet the reference criterion.",
+      "feedback_does_not_meet": "The observed bottom position does not appear to reach the reference depth.",
+      "feedback_cannot_assess": "Depth cannot be assessed reliably because the relevant landmarks are not sufficiently visible."
+    },
+    {
+      "id": "balance",
+      "name": "Balance over midfoot",
+      "source_page": 32,
+      "source_section": "Bar position and balance",
+      "side_view_assessability": "limited_requires_bar_and_foot_visibility",
+      "evidence_required": ["barbell_position", "foot_position"],
+      "rule": "The bar should remain directly over the middle of the foot.",
+      "measurement": "Estimated horizontal distance between bar position and foot midpoint.",
+      "limitations": "A single camera provides only a 2D projection. Perspective and camera alignment affect this estimate.",
+      "feedback_meets": "The observed bar path appears aligned with the middle of the foot.",
+      "feedback_does_not_meet": "The observed bar path appears to move away from the middle of the foot.",
+      "feedback_cannot_assess": "Bar-to-midfoot alignment cannot be assessed reliably from this footage."
+    },
+    {
+      "id": "back_angle",
+      "name": "Back angle and torso position",
+      "source_page": 25,
+      "source_section": "Back angle and bottom position",
+      "side_view_assessability": "estimated_from_visible_landmarks",
+      "evidence_required": ["shoulder_landmark", "hip_landmark"],
+      "rule": "Observe torso inclination and changes in back angle through the squat.",
+      "measurement": "Estimated torso angle relative to the horizontal.",
+      "limitations": "This is a 2D torso-line estimate, not a measurement of spinal alignment, rigidity, or loading.",
+      "feedback_meets": "The observed torso position is consistent with the reference description.",
+      "feedback_does_not_meet": "The observed torso position changes noticeably during the movement; review the annotated frames.",
+      "feedback_cannot_assess": "Torso position cannot be estimated reliably from the visible landmarks."
+    },
+    {
+      "id": "hip_drive",
+      "name": "Hip drive",
+      "source_page": 26,
+      "source_section": "Hip drive",
+      "side_view_assessability": "movement_proxy_only",
+      "evidence_required": ["hip_trajectory", "bottom_frame", "ascent_frames"],
+      "rule": "Observe whether the hips are driven upward out of the bottom position.",
+      "measurement": "Relative hip and shoulder movement during ascent.",
+      "limitations": "A video cannot establish muscle recruitment, intent, or the cause of a movement pattern.",
+      "feedback_meets": "The observed hip movement during ascent is consistent with the described hip-drive pattern.",
+      "feedback_does_not_meet": "The observed ascent pattern differs from the described hip-drive pattern.",
+      "feedback_cannot_assess": "Hip drive cannot be assessed reliably from this clip."
+    },
+    {
+      "id": "stance",
+      "name": "Stance width and toe angle",
+      "source_page": 32,
+      "source_section": "Stance",
+      "side_view_assessability": "not_assessable_from_side_view",
+      "evidence_required": ["frontal_or_oblique_foot_view"],
+      "rule": "The reference describes heels about shoulder-width apart and toes turned outward approximately 30 degrees.",
+      "measurement": null,
+      "limitations": "A side-view recording does not show stance width or toe angle reliably.",
+      "feedback_meets": null,
+      "feedback_does_not_meet": null,
+      "feedback_cannot_assess": "Stance width and toe angle require a frontal or oblique view."
+    },
+    {
+      "id": "knee_tracking",
+      "name": "Knee tracking",
+      "source_page": 32,
+      "source_section": "Knee position",
+      "side_view_assessability": "not_reliably_assessable_from_side_view",
+      "evidence_required": ["frontal_or_oblique_knee_and_foot_view"],
+      "rule": "The reference describes knees tracking parallel to the feet.",
+      "measurement": null,
+      "limitations": "A side-view recording cannot reliably establish medial or lateral knee tracking.",
+      "feedback_meets": null,
+      "feedback_does_not_meet": null,
+      "feedback_cannot_assess": "Knee tracking relative to the feet requires a frontal or oblique view."
+    },
+    {
+      "id": "eye_gaze",
+      "name": "Eye gaze",
+      "source_page": 26,
+      "source_section": "Eye gaze",
+      "side_view_assessability": "limited_visual_estimate",
+      "evidence_required": ["head_and_neck_visibility"],
+      "rule": "The reference recommends looking at a point on the floor approximately 4–5 feet ahead.",
+      "measurement": "Visual estimate of head and neck direction only.",
+      "limitations": "A video cannot reliably determine the lifter's actual focal point.",
+      "feedback_meets": null,
+      "feedback_does_not_meet": null,
+      "feedback_cannot_assess": "Actual eye gaze cannot be confirmed from this video."
+    },
+    {
+      "id": "bar_placement",
+      "name": "Bar placement",
+      "source_page": 31,
+      "source_section": "Bar placement",
+      "side_view_assessability": "limited_depends_on_visibility",
+      "evidence_required": ["bar_and_upper_back_visibility"],
+      "rule": "The reference describes low-bar placement just below the spine of the scapula.",
+      "measurement": null,
+      "limitations": "Anatomical landmarks and bar position may be obscured by clothing, body position, or camera resolution.",
+      "feedback_meets": null,
+      "feedback_does_not_meet": null,
+      "feedback_cannot_assess": "Bar placement cannot be confirmed from the visible footage."
+    },
+    {
+      "id": "bracing",
+      "name": "Breathing and bracing",
+      "source_page": 32,
+      "source_section": "Breathing and bracing",
+      "side_view_assessability": "not_directly_observable",
+      "evidence_required": [],
+      "rule": "The reference describes breath holding and bracing during the movement.",
+      "measurement": null,
+      "limitations": "Internal bracing and breathing cannot be reliably established from video alone.",
+      "feedback_meets": null,
+      "feedback_does_not_meet": null,
+      "feedback_cannot_assess": "Breathing and internal bracing cannot be assessed reliably from video."
+    }
+  ]
+}

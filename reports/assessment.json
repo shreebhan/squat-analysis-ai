@@ -1,0 +1,292 @@
+{
+  "skill_name": "Low-Bar Back Squat Assessment",
+  "skill_version": "1.0.0",
+  "reference_document": "Assignment reference PDF",
+  "assessment_statuses": [
+    "meets",
+    "does_not_meet",
+    "cannot_assess"
+  ],
+  "repetitions": [
+    {
+      "rep": 1,
+      "start_sec": 0.567,
+      "bottom_sec": 2.0,
+      "end_sec": 3.4,
+      "findings": [
+        {
+          "criterion_id": "depth",
+          "criterion": "Squat depth",
+          "assessment_status": "cannot_assess",
+          "source_page": 24,
+          "source_section": "Squat depth and bottom position",
+          "observation": "At 1.97s, the hip landmark was at normalized vertical position 0.822; the knee landmark was at 0.826.",
+          "interpretation": "This is a hip-versus-knee-center comparison only. It does not establish whether the hip joint passed below the top of the patella.",
+          "evidence": [
+            {
+              "timestamp_sec": 1.967,
+              "hip_y_normalized": 0.821718,
+              "knee_y_normalized": 0.825609,
+              "hip_below_knee_center_proxy": false
+            }
+          ],
+          "feedback": "Depth cannot be assessed reliably because the relevant landmarks are not sufficiently visible.",
+          "limitation": "The model detects the knee joint, not the top edge of the patella. Exact reference depth cannot be confirmed."
+        },
+        {
+          "criterion_id": "balance",
+          "criterion": "Balance over midfoot",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Bar position and balance",
+          "observation": "Barbell and foot midpoint positions are not tracked. Bar-to-midfoot alignment cannot be evaluated.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Bar-to-midfoot alignment cannot be assessed reliably from this footage.",
+          "limitation": "A single side-view camera provides only a 2D projection. Perspective and camera alignment affect this estimate."
+        },
+        {
+          "criterion_id": "back_angle",
+          "criterion": "Back angle and torso position",
+          "assessment_status": "cannot_assess",
+          "source_page": 25,
+          "source_section": "Back angle and bottom position",
+          "observation": "Torso angle ranged from 56.53° to 78.20° during this repetition. At the bottom frame it was 58.64°.",
+          "interpretation": "The torso inclination changed during the repetition. The reference does not provide a numerical acceptable angle or change threshold, so this is descriptive evidence rather than a technique verdict.",
+          "evidence": [
+            {
+              "bottom_timestamp_sec": 1.967,
+              "bottom_torso_angle_degrees": 58.64,
+              "minimum_torso_angle_degrees": 56.53,
+              "minimum_timestamp_sec": 1.5,
+              "maximum_torso_angle_degrees": 78.2,
+              "maximum_timestamp_sec": 3.4
+            }
+          ],
+          "feedback": "Torso position cannot be estimated reliably from the visible landmarks.",
+          "limitation": "The shoulder-to-hip line estimates 2D torso inclination. It does not measure spinal alignment, rigidity or loading."
+        },
+        {
+          "criterion_id": "hip_drive",
+          "criterion": "Hip drive",
+          "assessment_status": "cannot_assess",
+          "source_page": 26,
+          "source_section": "Hip drive",
+          "observation": "The hip landmark moved upward by 0.1499 normalized image units between the bottom and final measured frame.",
+          "interpretation": "Upward hip displacement is consistent with the hips rising during ascent. It does not establish muscle recruitment, intent or the complete hip-drive pattern.",
+          "evidence": [
+            {
+              "bottom_timestamp_sec": 1.967,
+              "end_observation_timestamp_sec": 3.4,
+              "bottom_hip_y_normalized": 0.821718,
+              "end_hip_y_normalized": 0.671846,
+              "upward_displacement_normalized": 0.14987
+            }
+          ],
+          "feedback": "Hip drive cannot be assessed reliably from this clip.",
+          "limitation": "Hip displacement is a movement proxy only. Video cannot establish muscle recruitment, intent or the cause of movement."
+        },
+        {
+          "criterion_id": "stance",
+          "criterion": "Stance width and toe angle",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Stance",
+          "observation": "Stance width and toe angle require a frontal or oblique view.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Stance width and toe angle require a frontal or oblique view.",
+          "limitation": "A side-view recording does not show stance width or toe angle reliably."
+        },
+        {
+          "criterion_id": "knee_tracking",
+          "criterion": "Knee tracking",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Knee position",
+          "observation": "Medial or lateral knee tracking relative to the feet cannot be established from this side view.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Knee tracking relative to the feet requires a frontal or oblique view.",
+          "limitation": "A side-view recording cannot reliably establish medial or lateral knee tracking."
+        },
+        {
+          "criterion_id": "eye_gaze",
+          "criterion": "Eye gaze",
+          "assessment_status": "cannot_assess",
+          "source_page": 26,
+          "source_section": "Eye gaze",
+          "observation": "The face and eyes are obscured. Actual focal point cannot be confirmed.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Actual eye gaze cannot be confirmed from this video.",
+          "limitation": "A video cannot reliably determine the lifter's actual focal point."
+        },
+        {
+          "criterion_id": "bar_placement",
+          "criterion": "Bar placement",
+          "assessment_status": "cannot_assess",
+          "source_page": 31,
+          "source_section": "Bar placement",
+          "observation": "Bar position relative to the scapular spine is not tracked reliably.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Bar placement cannot be confirmed from the visible footage.",
+          "limitation": "Anatomical landmarks and bar position may be obscured by clothing, body position, or camera resolution."
+        },
+        {
+          "criterion_id": "bracing",
+          "criterion": "Breathing and bracing",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Breathing and bracing",
+          "observation": "Internal breathing and bracing are not directly observable from this video.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Breathing and internal bracing cannot be assessed reliably from video.",
+          "limitation": "Internal bracing and breathing cannot be reliably established from video alone."
+        }
+      ]
+    },
+    {
+      "rep": 2,
+      "start_sec": 4.6,
+      "bottom_sec": 5.9,
+      "end_sec": 7.533,
+      "findings": [
+        {
+          "criterion_id": "depth",
+          "criterion": "Squat depth",
+          "assessment_status": "cannot_assess",
+          "source_page": 24,
+          "source_section": "Squat depth and bottom position",
+          "observation": "At 5.87s, the hip landmark was at normalized vertical position 0.806; the knee landmark was at 0.818.",
+          "interpretation": "This is a hip-versus-knee-center comparison only. It does not establish whether the hip joint passed below the top of the patella.",
+          "evidence": [
+            {
+              "timestamp_sec": 5.867,
+              "hip_y_normalized": 0.805869,
+              "knee_y_normalized": 0.817802,
+              "hip_below_knee_center_proxy": false
+            }
+          ],
+          "feedback": "Depth cannot be assessed reliably because the relevant landmarks are not sufficiently visible.",
+          "limitation": "The model detects the knee joint, not the top edge of the patella. Exact reference depth cannot be confirmed."
+        },
+        {
+          "criterion_id": "balance",
+          "criterion": "Balance over midfoot",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Bar position and balance",
+          "observation": "Barbell and foot midpoint positions are not tracked. Bar-to-midfoot alignment cannot be evaluated.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Bar-to-midfoot alignment cannot be assessed reliably from this footage.",
+          "limitation": "A single side-view camera provides only a 2D projection. Perspective and camera alignment affect this estimate."
+        },
+        {
+          "criterion_id": "back_angle",
+          "criterion": "Back angle and torso position",
+          "assessment_status": "cannot_assess",
+          "source_page": 25,
+          "source_section": "Back angle and bottom position",
+          "observation": "Torso angle ranged from 54.41° to 78.17° during this repetition. At the bottom frame it was 59.74°.",
+          "interpretation": "The torso inclination changed during the repetition. The reference does not provide a numerical acceptable angle or change threshold, so this is descriptive evidence rather than a technique verdict.",
+          "evidence": [
+            {
+              "bottom_timestamp_sec": 5.867,
+              "bottom_torso_angle_degrees": 59.74,
+              "minimum_torso_angle_degrees": 54.41,
+              "minimum_timestamp_sec": 6.2,
+              "maximum_torso_angle_degrees": 78.17,
+              "maximum_timestamp_sec": 7.533
+            }
+          ],
+          "feedback": "Torso position cannot be estimated reliably from the visible landmarks.",
+          "limitation": "The shoulder-to-hip line estimates 2D torso inclination. It does not measure spinal alignment, rigidity or loading."
+        },
+        {
+          "criterion_id": "hip_drive",
+          "criterion": "Hip drive",
+          "assessment_status": "cannot_assess",
+          "source_page": 26,
+          "source_section": "Hip drive",
+          "observation": "The hip landmark moved upward by 0.1369 normalized image units between the bottom and final measured frame.",
+          "interpretation": "Upward hip displacement is consistent with the hips rising during ascent. It does not establish muscle recruitment, intent or the complete hip-drive pattern.",
+          "evidence": [
+            {
+              "bottom_timestamp_sec": 5.867,
+              "end_observation_timestamp_sec": 7.533,
+              "bottom_hip_y_normalized": 0.805869,
+              "end_hip_y_normalized": 0.668996,
+              "upward_displacement_normalized": 0.13687
+            }
+          ],
+          "feedback": "Hip drive cannot be assessed reliably from this clip.",
+          "limitation": "Hip displacement is a movement proxy only. Video cannot establish muscle recruitment, intent or the cause of movement."
+        },
+        {
+          "criterion_id": "stance",
+          "criterion": "Stance width and toe angle",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Stance",
+          "observation": "Stance width and toe angle require a frontal or oblique view.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Stance width and toe angle require a frontal or oblique view.",
+          "limitation": "A side-view recording does not show stance width or toe angle reliably."
+        },
+        {
+          "criterion_id": "knee_tracking",
+          "criterion": "Knee tracking",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Knee position",
+          "observation": "Medial or lateral knee tracking relative to the feet cannot be established from this side view.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Knee tracking relative to the feet requires a frontal or oblique view.",
+          "limitation": "A side-view recording cannot reliably establish medial or lateral knee tracking."
+        },
+        {
+          "criterion_id": "eye_gaze",
+          "criterion": "Eye gaze",
+          "assessment_status": "cannot_assess",
+          "source_page": 26,
+          "source_section": "Eye gaze",
+          "observation": "The face and eyes are obscured. Actual focal point cannot be confirmed.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Actual eye gaze cannot be confirmed from this video.",
+          "limitation": "A video cannot reliably determine the lifter's actual focal point."
+        },
+        {
+          "criterion_id": "bar_placement",
+          "criterion": "Bar placement",
+          "assessment_status": "cannot_assess",
+          "source_page": 31,
+          "source_section": "Bar placement",
+          "observation": "Bar position relative to the scapular spine is not tracked reliably.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Bar placement cannot be confirmed from the visible footage.",
+          "limitation": "Anatomical landmarks and bar position may be obscured by clothing, body position, or camera resolution."
+        },
+        {
+          "criterion_id": "bracing",
+          "criterion": "Breathing and bracing",
+          "assessment_status": "cannot_assess",
+          "source_page": 32,
+          "source_section": "Breathing and bracing",
+          "observation": "Internal breathing and bracing are not directly observable from this video.",
+          "interpretation": "The criterion remains unassessed. No positive or negative technique conclusion is justified by the available footage.",
+          "evidence": [],
+          "feedback": "Breathing and internal bracing cannot be assessed reliably from video.",
+          "limitation": "Internal bracing and breathing cannot be reliably established from video alone."
+        }
+      ]
+    }
+  ]
+}

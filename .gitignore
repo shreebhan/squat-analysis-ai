@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+
+# Generated video files
+*.mp4
+*.mov
+*.avi
+
+# Generated outputs
+generated_videos/
+reports/generated/
